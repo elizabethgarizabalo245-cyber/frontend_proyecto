@@ -1,0 +1,39 @@
+/* Estilos simples siguiendo buenas prácticas: nombres de clases semánticas, variables CSS si fueran necesarias. */
+:root{
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --accent:#1f6feb;
+  --muted:#6b7280;
+}
+
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:#0f172a;
+}
+
+.app-container{
+  max-width:900px;
+  margin:24px auto;
+  padding:16px;
+}
+
+header h1{ margin:0; font-size:1.6rem }
+.subtitle{ color:var(--muted); margin-top:4px }
+
+.module-card{
+  background:var(--card);
+  padding:16px;
+  border-radius:12px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.06);
+  margin-top:12px;
+}
+
+.checklist { margin-top:12px }
+.checklist-stats{ margin-bottom:8px; color:var(--muted) }
+ul{ list-style:none; padding:0; margin:0 }
+li{ display:flex; align-items:center; padding:8px 0; border-bottom:1px dashed #e6edf3 }
+li.done .item-text{ text-decoration:line-through; color:var(--muted) }
+input[type="checkbox"]{ margin-right:8px }
+footer{ margin-top:18px; color:var(--muted) }
